@@ -52,6 +52,12 @@ int main() {
 
         auth.logout();
 
+        if (auth.login("Driver01", "Driver@1234"))
+            throw runtime_error("Username comparison should be case-sensitive");
+
+        if (auth.login("driver01", "driver@1234"))
+            throw runtime_error("Password comparison should be case-sensitive");
+
         // Test Customer
         if (!auth.login("customer01", "Customer@1234"))
             throw runtime_error("Customer login failed");

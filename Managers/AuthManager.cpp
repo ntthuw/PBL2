@@ -90,12 +90,8 @@ int AuthManager::findIndexById(const string& id) const {
 int AuthManager::findIndexByUsername(
     const string& login
 ) const {
-    const string key = lowerAscii(login);
-
     for (size_t i = 0; i < users.size(); ++i) {
-        if (
-            lowerAscii(users[i].getUsername()) == key
-        ) {
+        if (users[i].getUsername() == login) {
             return static_cast<int>(i);
         }
     }

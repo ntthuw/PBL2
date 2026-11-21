@@ -5,9 +5,9 @@
 #include "Managers/ExpenseManager.h"
 #include "Managers/InvoiceManager.h"
 #include "Policies/FeePolicy.h"
-#include "Object/Driver.h"
-#include "Object/Janitor.h"
-#include "Object/Manager.h"
+#include "Objects/Driver.h"
+#include "Objects/Janitor.h"
+#include "Objects/Manager.h"
 #include <algorithm>
 #include <cctype>
 #include <ctime>
