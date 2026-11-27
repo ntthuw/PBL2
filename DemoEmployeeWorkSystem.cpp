@@ -1,4 +1,5 @@
 #include "EmployeeWorkSystem.h"
+#include "FileIO/AssignmentHistory.h"
 #include "Objects/Driver.h"
 #include "Objects/Janitor.h"
 #include "Objects/Manager.h"
@@ -6,6 +7,7 @@
 #include "Objects/Assignment.h"
 
 #include <iostream>
+#include <cerrno>
 #include <fstream>
 #include <sstream>
 #include <vector>
@@ -38,9 +40,10 @@ namespace
         return fields;
     }
 
-    vector<vector<string> > readTable(const string& fileName, size_t expectedFields)
+    vector<vector<string> > readTable(const string& fileName, size_t expectedFields, bool optional = false)
     {
         ifstream input(fileName.c_str());
+        if (!input.is_open() && optional && errno == ENOENT) return {};
         if (!input.is_open())
             throw runtime_error("Cannot open data file: " + fileName);
 
@@ -740,6 +743,8 @@ int main()
         loadEmployees(system);
         loadVehicles(system);
         loadAssignments(system);
+        loadAssignmentHistory(system, readTable("data/assignment_history.txt", 7, true),
+                              readTable("data/attendance.txt", 4, true));
 
         cout << "\nDa nap du lieu thanh cong. Attendance duoc tao tu Assignment.\n";
         cout << "So nhan vien: " << employeeManager.getSize()

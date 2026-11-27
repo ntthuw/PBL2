@@ -128,19 +128,25 @@ namespace
         int month = 0;
         int day = 0;
 
-        if (date.length() != 10 ||
-            sscanf(
+        if (date.length() != 10 || date[4] != '-' || date[7] != '-')
+        {
+            return false;
+        }
+        for (size_t i = 0; i < date.size(); ++i)
+        {
+            if (i != 4 && i != 7 && (date[i] < '0' || date[i] > '9'))
+            {
+                return false;
+            }
+        }
+
+        if (sscanf(
                 date.c_str(),
                 "%4d-%2d-%2d",
                 &year,
                 &month,
                 &day
             ) != 3)
-        {
-            return false;
-        }
-
-        if (date[4] != '-' || date[7] != '-')
         {
             return false;
         }
@@ -764,9 +770,9 @@ const Employee* EmployeeWorkSystem::findEmployeeById(
 // TAO ASSIGNMENT
 // ============================================================
 
-void EmployeeWorkSystem::createAssignment(
+void EmployeeWorkSystem::validateNewAssignmentSlot(
     const Assignment& assignment
-)
+) const
 {
     if (assignment.getAssignment_id().empty())
     {
@@ -800,16 +806,6 @@ void EmployeeWorkSystem::createAssignment(
         );
     }
 
-    if (compareDates(
-        assignment.getAssignment_date(),
-        getCurrentDate()
-    ) < 0)
-    {
-        throw invalid_argument(
-            "Cannot create an assignment in the past!"
-        );
-    }
-
     int sh, sm, eh, em;
 
     if (!getShiftTime(
@@ -818,6 +814,18 @@ void EmployeeWorkSystem::createAssignment(
     ))
     {
         throw invalid_argument("Invalid shift ID!");
+    }
+}
+
+void EmployeeWorkSystem::createAssignment(
+    const Assignment& assignment
+)
+{
+    validateNewAssignmentSlot(assignment);
+
+    if (compareDates(assignment.getAssignment_date(), getCurrentDate()) < 0)
+    {
+        throw invalid_argument("Cannot create an assignment in the past!");
     }
 
     // Khong tao moi Assignment neu ca trong ngay hom nay da bat dau.
@@ -838,6 +846,27 @@ void EmployeeWorkSystem::createAssignment(
         );
     }
 
+    insertAssignmentWithAttendance(assignment);
+}
+
+void EmployeeWorkSystem::restoreAssignedAssignment(const Assignment& assignment)
+{
+    validateNewAssignmentSlot(assignment);
+    if (assignment.getAssignment_status() != "Assigned")
+    {
+        throw invalid_argument("A confirmed assignment must have Assigned status!");
+    }
+    validateTeamComposition(assignment.getEmployee_ids());
+    if (assignment.getVehicle_id().empty())
+    {
+        throw invalid_argument("A confirmed assignment must have a vehicle!");
+    }
+
+    insertAssignmentWithAttendance(assignment);
+}
+
+void EmployeeWorkSystem::insertAssignmentWithAttendance(const Assignment& assignment)
+{
     const vector<string>& employeeIds =
         assignment.getEmployee_ids();
 

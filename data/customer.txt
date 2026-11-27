@@ -2,3 +2,603 @@ KH001|Household|Nguyen Van An|0905123456|Hai Chau Da Nang|Area1
 KH002|Household|Tran Thi Binh|0912345678|Thanh Khe Da Nang|Area2
 KH003|Business|Van phong ABC|0987654321|Lien Chieu Da Nang|Type1
 KH004|Business|Cho Dong Da|0934567890|Hai Chau Da Nang|Type2
+KH005|Business|Tap hoa An Mien|0907000005|12 Nguyen Van Linh, Da Nang|Type2
+KH006|Business|Sieu thi mini Song Han|0907000006|15 Nguyen Van Linh, Da Nang|Type2
+KH007|Business|Cua hang trai cay Gia Han|0907000007|18 Nguyen Van Linh, Da Nang|Type2
+KH008|Business|Nha sach Binh Minh|0907000008|21 Nguyen Van Linh, Da Nang|Type2
+KH009|Business|Cua hang rau sach Minh Chau|0907000009|24 Nguyen Van Linh, Da Nang|Type2
+KH010|Business|Tiem banh Minh Tam|0907000010|27 Nguyen Van Linh, Da Nang|Type2
+KH011|Business|Quan com Thanh Truc|0907000011|30 Nguyen Van Linh, Da Nang|Type2
+KH012|Business|Quan mi Thanh Binh|0907000012|33 Nguyen Van Linh, Da Nang|Type2
+KH013|Business|Tiem ca phe Dai Phat|0907000013|36 Nguyen Van Linh, Da Nang|Type2
+KH014|Business|Cua hang nong san Bao An|0907000014|39 Nguyen Van Linh, Da Nang|Type2
+KH015|Business|Cua hang do go Hong Phuc|0907000015|42 Nguyen Van Linh, Da Nang|Type2
+KH016|Business|Cua hang vai Thuan An|0907000016|45 Nguyen Van Linh, Da Nang|Type2
+KH017|Business|Cua hang gia dung Hoa Moc|0907000017|48 Nguyen Van Linh, Da Nang|Type2
+KH018|Business|Quan bun Thien An|0907000018|51 Nguyen Van Linh, Da Nang|Type2
+KH019|Business|Cua hang do dien Truc Lam|0907000019|54 Nguyen Van Linh, Da Nang|Type2
+KH020|Business|Tiem hoa Kim Ngan|0907000020|57 Nguyen Van Linh, Da Nang|Type2
+KH021|Business|Cua hang thuc pham Van Loc|0907000021|60 Nguyen Van Linh, Da Nang|Type2
+KH022|Business|Cua hang giay Ngoc Minh|0907000022|63 Nguyen Van Linh, Da Nang|Type2
+KH023|Business|Tiem may An Phuc|0907000023|66 Nguyen Van Linh, Da Nang|Type2
+KH024|Business|Xuong in An Khang|0907000024|69 Nguyen Van Linh, Da Nang|Type2
+KH025|Business|Xuong moc An Mien|0907000025|72 Nguyen Van Linh, Da Nang|Type2
+KH026|Business|Xuong co khi Song Han|0907000026|75 Nguyen Van Linh, Da Nang|Type2
+KH027|Business|Cua hang gom Gia Han|0907000027|78 Nguyen Van Linh, Da Nang|Type2
+KH028|Business|Cua hang do the thao Binh Minh|0907000028|81 Nguyen Van Linh, Da Nang|Type2
+KH029|Business|Cua hang do choi Minh Chau|0907000029|84 Nguyen Van Linh, Da Nang|Type2
+KH030|Business|Quan an Minh Tam|0907000030|87 Nguyen Van Linh, Da Nang|Type2
+KH031|Business|Van phong tu van An Mien|0907000031|90 Nguyen Van Linh, Da Nang|Type1
+KH032|Business|Van phong thiet ke Bao An|0907000032|93 Nguyen Van Linh, Da Nang|Type1
+KH033|Business|Trung tam ngoai ngu An Phuc|0907000033|96 Nguyen Van Linh, Da Nang|Type1
+KH034|Business|Trung tam tin hoc Thanh Binh|0907000034|99 Nguyen Van Linh, Da Nang|Type1
+KH035|Household|Nguyen Thi Mai|0907000035|Kiet 102/6 Nguyen Van Linh, Da Nang|Area1
+KH036|Business|Tap hoa Binh Minh|0907000036|13 Hoang Dieu, Da Nang|Type2
+KH037|Business|Sieu thi mini Minh Chau|0907000037|16 Hoang Dieu, Da Nang|Type2
+KH038|Business|Cua hang trai cay Minh Tam|0907000038|19 Hoang Dieu, Da Nang|Type2
+KH039|Business|Nha sach Thanh Truc|0907000039|22 Hoang Dieu, Da Nang|Type2
+KH040|Business|Cua hang rau sach Thanh Binh|0907000040|25 Hoang Dieu, Da Nang|Type2
+KH041|Business|Tiem banh Dai Phat|0907000041|28 Hoang Dieu, Da Nang|Type2
+KH042|Business|Quan com Bao An|0907000042|31 Hoang Dieu, Da Nang|Type2
+KH043|Business|Quan mi Hong Phuc|0907000043|34 Hoang Dieu, Da Nang|Type2
+KH044|Business|Tiem ca phe Thuan An|0907000044|37 Hoang Dieu, Da Nang|Type2
+KH045|Business|Cua hang nong san Hoa Moc|0907000045|40 Hoang Dieu, Da Nang|Type2
+KH046|Business|Cua hang do go Thien An|0907000046|43 Hoang Dieu, Da Nang|Type2
+KH047|Business|Cua hang vai Truc Lam|0907000047|46 Hoang Dieu, Da Nang|Type2
+KH048|Business|Cua hang gia dung Kim Ngan|0907000048|49 Hoang Dieu, Da Nang|Type2
+KH049|Business|Quan bun Van Loc|0907000049|52 Hoang Dieu, Da Nang|Type2
+KH050|Business|Cua hang do dien Ngoc Minh|0907000050|55 Hoang Dieu, Da Nang|Type2
+KH051|Business|Tiem hoa An Phuc|0907000051|58 Hoang Dieu, Da Nang|Type2
+KH052|Business|Cua hang thuc pham An Khang|0907000052|61 Hoang Dieu, Da Nang|Type2
+KH053|Business|Cua hang giay An Mien|0907000053|64 Hoang Dieu, Da Nang|Type2
+KH054|Business|Tiem may Song Han|0907000054|67 Hoang Dieu, Da Nang|Type2
+KH055|Business|Xuong in Gia Han|0907000055|70 Hoang Dieu, Da Nang|Type2
+KH056|Business|Xuong moc Binh Minh|0907000056|73 Hoang Dieu, Da Nang|Type2
+KH057|Business|Xuong co khi Minh Chau|0907000057|76 Hoang Dieu, Da Nang|Type2
+KH058|Business|Cua hang gom Minh Tam|0907000058|79 Hoang Dieu, Da Nang|Type2
+KH059|Business|Cua hang do the thao Thanh Truc|0907000059|82 Hoang Dieu, Da Nang|Type2
+KH060|Business|Cua hang do choi Thanh Binh|0907000060|85 Hoang Dieu, Da Nang|Type2
+KH061|Business|Quan an Dai Phat|0907000061|88 Hoang Dieu, Da Nang|Type2
+KH062|Business|Van phong tu van Binh Minh|0907000062|91 Hoang Dieu, Da Nang|Type1
+KH063|Business|Van phong thiet ke Hoa Moc|0907000063|94 Hoang Dieu, Da Nang|Type1
+KH064|Business|Trung tam ngoai ngu Song Han|0907000064|97 Hoang Dieu, Da Nang|Type1
+KH065|Household|Tran Van Hai|0907000065|100 Hoang Dieu, Da Nang|Area2
+KH066|Business|Tap hoa Thanh Truc|0907000066|14 Le Dinh Ly, Da Nang|Type2
+KH067|Business|Sieu thi mini Thanh Binh|0907000067|17 Le Dinh Ly, Da Nang|Type2
+KH068|Business|Cua hang trai cay Dai Phat|0907000068|20 Le Dinh Ly, Da Nang|Type2
+KH069|Business|Nha sach Bao An|0907000069|23 Le Dinh Ly, Da Nang|Type2
+KH070|Business|Cua hang rau sach Hong Phuc|0907000070|26 Le Dinh Ly, Da Nang|Type2
+KH071|Business|Tiem banh Thuan An|0907000071|29 Le Dinh Ly, Da Nang|Type2
+KH072|Business|Quan com Hoa Moc|0907000072|32 Le Dinh Ly, Da Nang|Type2
+KH073|Business|Quan mi Thien An|0907000073|35 Le Dinh Ly, Da Nang|Type2
+KH074|Business|Tiem ca phe Truc Lam|0907000074|38 Le Dinh Ly, Da Nang|Type2
+KH075|Business|Cua hang nong san Kim Ngan|0907000075|41 Le Dinh Ly, Da Nang|Type2
+KH076|Business|Cua hang do go Van Loc|0907000076|44 Le Dinh Ly, Da Nang|Type2
+KH077|Business|Cua hang vai Ngoc Minh|0907000077|47 Le Dinh Ly, Da Nang|Type2
+KH078|Business|Cua hang gia dung An Phuc|0907000078|50 Le Dinh Ly, Da Nang|Type2
+KH079|Business|Quan bun An Khang|0907000079|53 Le Dinh Ly, Da Nang|Type2
+KH080|Business|Cua hang do dien An Mien|0907000080|56 Le Dinh Ly, Da Nang|Type2
+KH081|Business|Tiem hoa Song Han|0907000081|59 Le Dinh Ly, Da Nang|Type2
+KH082|Business|Cua hang thuc pham Gia Han|0907000082|62 Le Dinh Ly, Da Nang|Type2
+KH083|Business|Cua hang giay Binh Minh|0907000083|65 Le Dinh Ly, Da Nang|Type2
+KH084|Business|Tiem may Minh Chau|0907000084|68 Le Dinh Ly, Da Nang|Type2
+KH085|Business|Xuong in Minh Tam|0907000085|71 Le Dinh Ly, Da Nang|Type2
+KH086|Business|Xuong moc Thanh Truc|0907000086|74 Le Dinh Ly, Da Nang|Type2
+KH087|Business|Xuong co khi Thanh Binh|0907000087|77 Le Dinh Ly, Da Nang|Type2
+KH088|Business|Cua hang gom Dai Phat|0907000088|80 Le Dinh Ly, Da Nang|Type2
+KH089|Business|Cua hang do the thao Bao An|0907000089|83 Le Dinh Ly, Da Nang|Type2
+KH090|Business|Cua hang do choi Hong Phuc|0907000090|86 Le Dinh Ly, Da Nang|Type2
+KH091|Business|Quan an Thuan An|0907000091|89 Le Dinh Ly, Da Nang|Type2
+KH092|Business|Van phong tu van Thanh Truc|0907000092|92 Le Dinh Ly, Da Nang|Type1
+KH093|Business|Van phong thiet ke Kim Ngan|0907000093|95 Le Dinh Ly, Da Nang|Type1
+KH094|Business|Trung tam ngoai ngu Minh Chau|0907000094|98 Le Dinh Ly, Da Nang|Type1
+KH095|Household|Le Thi Dao|0907000095|Kiet 101/6 Le Dinh Ly, Da Nang|Area1
+KH096|Business|Tap hoa Bao An|0907000096|15 Hai Phong, Da Nang|Type2
+KH097|Business|Sieu thi mini Hong Phuc|0907000097|18 Hai Phong, Da Nang|Type2
+KH098|Business|Cua hang trai cay Thuan An|0907000098|21 Hai Phong, Da Nang|Type2
+KH099|Business|Nha sach Hoa Moc|0907000099|24 Hai Phong, Da Nang|Type2
+KH100|Business|Cua hang rau sach Thien An|0907000100|27 Hai Phong, Da Nang|Type2
+KH101|Business|Tiem banh Truc Lam|0907000101|30 Hai Phong, Da Nang|Type2
+KH102|Business|Quan com Kim Ngan|0907000102|33 Hai Phong, Da Nang|Type2
+KH103|Business|Quan mi Van Loc|0907000103|36 Hai Phong, Da Nang|Type2
+KH104|Business|Tiem ca phe Ngoc Minh|0907000104|39 Hai Phong, Da Nang|Type2
+KH105|Business|Cua hang nong san An Phuc|0907000105|42 Hai Phong, Da Nang|Type2
+KH106|Business|Cua hang do go An Khang|0907000106|45 Hai Phong, Da Nang|Type2
+KH107|Business|Cua hang vai An Mien|0907000107|48 Hai Phong, Da Nang|Type2
+KH108|Business|Cua hang gia dung Song Han|0907000108|51 Hai Phong, Da Nang|Type2
+KH109|Business|Quan bun Gia Han|0907000109|54 Hai Phong, Da Nang|Type2
+KH110|Business|Cua hang do dien Binh Minh|0907000110|57 Hai Phong, Da Nang|Type2
+KH111|Business|Tiem hoa Minh Chau|0907000111|60 Hai Phong, Da Nang|Type2
+KH112|Business|Cua hang thuc pham Minh Tam|0907000112|63 Hai Phong, Da Nang|Type2
+KH113|Business|Cua hang giay Thanh Truc|0907000113|66 Hai Phong, Da Nang|Type2
+KH114|Business|Tiem may Thanh Binh|0907000114|69 Hai Phong, Da Nang|Type2
+KH115|Business|Xuong in Dai Phat|0907000115|72 Hai Phong, Da Nang|Type2
+KH116|Business|Xuong moc Bao An|0907000116|75 Hai Phong, Da Nang|Type2
+KH117|Business|Xuong co khi Hong Phuc|0907000117|78 Hai Phong, Da Nang|Type2
+KH118|Business|Cua hang gom Thuan An|0907000118|81 Hai Phong, Da Nang|Type2
+KH119|Business|Cua hang do the thao Hoa Moc|0907000119|84 Hai Phong, Da Nang|Type2
+KH120|Business|Cua hang do choi Thien An|0907000120|87 Hai Phong, Da Nang|Type2
+KH121|Business|Quan an Truc Lam|0907000121|90 Hai Phong, Da Nang|Type2
+KH122|Business|Van phong tu van Bao An|0907000122|93 Hai Phong, Da Nang|Type1
+KH123|Business|Van phong thiet ke An Phuc|0907000123|96 Hai Phong, Da Nang|Type1
+KH124|Business|Trung tam ngoai ngu Thanh Binh|0907000124|99 Hai Phong, Da Nang|Type1
+KH125|Household|Pham Minh Son|0907000125|102 Hai Phong, Da Nang|Area2
+KH126|Business|Tap hoa Hoa Moc|0907000126|16 Ong Ich Khiem, Da Nang|Type2
+KH127|Business|Sieu thi mini Thien An|0907000127|19 Ong Ich Khiem, Da Nang|Type2
+KH128|Business|Cua hang trai cay Truc Lam|0907000128|22 Ong Ich Khiem, Da Nang|Type2
+KH129|Business|Nha sach Kim Ngan|0907000129|25 Ong Ich Khiem, Da Nang|Type2
+KH130|Business|Cua hang rau sach Van Loc|0907000130|28 Ong Ich Khiem, Da Nang|Type2
+KH131|Business|Tiem banh Ngoc Minh|0907000131|31 Ong Ich Khiem, Da Nang|Type2
+KH132|Business|Quan com An Phuc|0907000132|34 Ong Ich Khiem, Da Nang|Type2
+KH133|Business|Quan mi An Khang|0907000133|37 Ong Ich Khiem, Da Nang|Type2
+KH134|Business|Tiem ca phe An Mien|0907000134|40 Ong Ich Khiem, Da Nang|Type2
+KH135|Business|Cua hang nong san Song Han|0907000135|43 Ong Ich Khiem, Da Nang|Type2
+KH136|Business|Cua hang do go Gia Han|0907000136|46 Ong Ich Khiem, Da Nang|Type2
+KH137|Business|Cua hang vai Binh Minh|0907000137|49 Ong Ich Khiem, Da Nang|Type2
+KH138|Business|Cua hang gia dung Minh Chau|0907000138|52 Ong Ich Khiem, Da Nang|Type2
+KH139|Business|Quan bun Minh Tam|0907000139|55 Ong Ich Khiem, Da Nang|Type2
+KH140|Business|Cua hang do dien Thanh Truc|0907000140|58 Ong Ich Khiem, Da Nang|Type2
+KH141|Business|Tiem hoa Thanh Binh|0907000141|61 Ong Ich Khiem, Da Nang|Type2
+KH142|Business|Cua hang thuc pham Dai Phat|0907000142|64 Ong Ich Khiem, Da Nang|Type2
+KH143|Business|Cua hang giay Bao An|0907000143|67 Ong Ich Khiem, Da Nang|Type2
+KH144|Business|Tiem may Hong Phuc|0907000144|70 Ong Ich Khiem, Da Nang|Type2
+KH145|Business|Xuong in Thuan An|0907000145|73 Ong Ich Khiem, Da Nang|Type2
+KH146|Business|Xuong moc Hoa Moc|0907000146|76 Ong Ich Khiem, Da Nang|Type2
+KH147|Business|Xuong co khi Thien An|0907000147|79 Ong Ich Khiem, Da Nang|Type2
+KH148|Business|Cua hang gom Truc Lam|0907000148|82 Ong Ich Khiem, Da Nang|Type2
+KH149|Business|Cua hang do the thao Kim Ngan|0907000149|85 Ong Ich Khiem, Da Nang|Type2
+KH150|Business|Cua hang do choi Van Loc|0907000150|88 Ong Ich Khiem, Da Nang|Type2
+KH151|Business|Quan an Ngoc Minh|0907000151|91 Ong Ich Khiem, Da Nang|Type2
+KH152|Business|Van phong tu van Hoa Moc|0907000152|94 Ong Ich Khiem, Da Nang|Type1
+KH153|Business|Van phong thiet ke Song Han|0907000153|97 Ong Ich Khiem, Da Nang|Type1
+KH154|Business|Trung tam ngoai ngu Hong Phuc|0907000154|100 Ong Ich Khiem, Da Nang|Type1
+KH155|Household|Vo Thi Thu|0907000155|Kiet 103/6 Ong Ich Khiem, Da Nang|Area1
+KH156|Business|Tap hoa Kim Ngan|0907000156|12 Le Duan, Da Nang|Type2
+KH157|Business|Sieu thi mini Van Loc|0907000157|15 Le Duan, Da Nang|Type2
+KH158|Business|Cua hang trai cay Ngoc Minh|0907000158|18 Le Duan, Da Nang|Type2
+KH159|Business|Nha sach An Phuc|0907000159|21 Le Duan, Da Nang|Type2
+KH160|Business|Cua hang rau sach An Khang|0907000160|24 Le Duan, Da Nang|Type2
+KH161|Business|Tiem banh An Mien|0907000161|27 Le Duan, Da Nang|Type2
+KH162|Business|Quan com Song Han|0907000162|30 Le Duan, Da Nang|Type2
+KH163|Business|Quan mi Gia Han|0907000163|33 Le Duan, Da Nang|Type2
+KH164|Business|Tiem ca phe Binh Minh|0907000164|36 Le Duan, Da Nang|Type2
+KH165|Business|Cua hang nong san Minh Chau|0907000165|39 Le Duan, Da Nang|Type2
+KH166|Business|Cua hang do go Minh Tam|0907000166|42 Le Duan, Da Nang|Type2
+KH167|Business|Cua hang vai Thanh Truc|0907000167|45 Le Duan, Da Nang|Type2
+KH168|Business|Cua hang gia dung Thanh Binh|0907000168|48 Le Duan, Da Nang|Type2
+KH169|Business|Quan bun Dai Phat|0907000169|51 Le Duan, Da Nang|Type2
+KH170|Business|Cua hang do dien Bao An|0907000170|54 Le Duan, Da Nang|Type2
+KH171|Business|Tiem hoa Hong Phuc|0907000171|57 Le Duan, Da Nang|Type2
+KH172|Business|Cua hang thuc pham Thuan An|0907000172|60 Le Duan, Da Nang|Type2
+KH173|Business|Cua hang giay Hoa Moc|0907000173|63 Le Duan, Da Nang|Type2
+KH174|Business|Tiem may Thien An|0907000174|66 Le Duan, Da Nang|Type2
+KH175|Business|Xuong in Truc Lam|0907000175|69 Le Duan, Da Nang|Type2
+KH176|Business|Xuong moc Kim Ngan|0907000176|72 Le Duan, Da Nang|Type2
+KH177|Business|Xuong co khi Van Loc|0907000177|75 Le Duan, Da Nang|Type2
+KH178|Business|Cua hang gom Ngoc Minh|0907000178|78 Le Duan, Da Nang|Type2
+KH179|Business|Cua hang do the thao An Phuc|0907000179|81 Le Duan, Da Nang|Type2
+KH180|Business|Cua hang do choi An Khang|0907000180|84 Le Duan, Da Nang|Type2
+KH181|Business|Quan an An Mien|0907000181|87 Le Duan, Da Nang|Type2
+KH182|Business|Van phong tu van Kim Ngan|0907000182|90 Le Duan, Da Nang|Type1
+KH183|Business|Van phong thiet ke Minh Chau|0907000183|93 Le Duan, Da Nang|Type1
+KH184|Business|Trung tam ngoai ngu Thien An|0907000184|96 Le Duan, Da Nang|Type1
+KH185|Business|Trung tam tin hoc Gia Han|0907000185|99 Le Duan, Da Nang|Type1
+KH186|Household|Hoang Van Phu|0907000186|102 Le Duan, Da Nang|Area2
+KH187|Business|Tap hoa An Phuc|0907000187|13 Tran Cao Van, Da Nang|Type2
+KH188|Business|Sieu thi mini An Khang|0907000188|16 Tran Cao Van, Da Nang|Type2
+KH189|Business|Cua hang trai cay An Mien|0907000189|19 Tran Cao Van, Da Nang|Type2
+KH190|Business|Nha sach Song Han|0907000190|22 Tran Cao Van, Da Nang|Type2
+KH191|Business|Cua hang rau sach Gia Han|0907000191|25 Tran Cao Van, Da Nang|Type2
+KH192|Business|Tiem banh Binh Minh|0907000192|28 Tran Cao Van, Da Nang|Type2
+KH193|Business|Quan com Minh Chau|0907000193|31 Tran Cao Van, Da Nang|Type2
+KH194|Business|Quan mi Minh Tam|0907000194|34 Tran Cao Van, Da Nang|Type2
+KH195|Business|Tiem ca phe Thanh Truc|0907000195|37 Tran Cao Van, Da Nang|Type2
+KH196|Business|Cua hang nong san Thanh Binh|0907000196|40 Tran Cao Van, Da Nang|Type2
+KH197|Business|Cua hang do go Dai Phat|0907000197|43 Tran Cao Van, Da Nang|Type2
+KH198|Business|Cua hang vai Bao An|0907000198|46 Tran Cao Van, Da Nang|Type2
+KH199|Business|Cua hang gia dung Hong Phuc|0907000199|49 Tran Cao Van, Da Nang|Type2
+KH200|Business|Quan bun Thuan An|0907000200|52 Tran Cao Van, Da Nang|Type2
+KH201|Business|Cua hang do dien Hoa Moc|0907000201|55 Tran Cao Van, Da Nang|Type2
+KH202|Business|Tiem hoa Thien An|0907000202|58 Tran Cao Van, Da Nang|Type2
+KH203|Business|Cua hang thuc pham Truc Lam|0907000203|61 Tran Cao Van, Da Nang|Type2
+KH204|Business|Cua hang giay Kim Ngan|0907000204|64 Tran Cao Van, Da Nang|Type2
+KH205|Business|Tiem may Van Loc|0907000205|67 Tran Cao Van, Da Nang|Type2
+KH206|Business|Xuong in Ngoc Minh|0907000206|70 Tran Cao Van, Da Nang|Type2
+KH207|Business|Xuong moc An Phuc|0907000207|73 Tran Cao Van, Da Nang|Type2
+KH208|Business|Xuong co khi An Khang|0907000208|76 Tran Cao Van, Da Nang|Type2
+KH209|Business|Cua hang gom An Mien|0907000209|79 Tran Cao Van, Da Nang|Type2
+KH210|Business|Cua hang do the thao Song Han|0907000210|82 Tran Cao Van, Da Nang|Type2
+KH211|Business|Cua hang do choi Gia Han|0907000211|85 Tran Cao Van, Da Nang|Type2
+KH212|Business|Quan an Binh Minh|0907000212|88 Tran Cao Van, Da Nang|Type2
+KH213|Business|Van phong tu van An Phuc|0907000213|91 Tran Cao Van, Da Nang|Type1
+KH214|Business|Van phong thiet ke Thanh Binh|0907000214|94 Tran Cao Van, Da Nang|Type1
+KH215|Business|Trung tam ngoai ngu Van Loc|0907000215|97 Tran Cao Van, Da Nang|Type1
+KH216|Household|Do Thi Hien|0907000216|Kiet 100/6 Tran Cao Van, Da Nang|Area1
+KH217|Business|Tap hoa Song Han|0907000217|14 Dien Bien Phu, Da Nang|Type2
+KH218|Business|Sieu thi mini Gia Han|0907000218|17 Dien Bien Phu, Da Nang|Type2
+KH219|Business|Cua hang trai cay Binh Minh|0907000219|20 Dien Bien Phu, Da Nang|Type2
+KH220|Business|Nha sach Minh Chau|0907000220|23 Dien Bien Phu, Da Nang|Type2
+KH221|Business|Cua hang rau sach Minh Tam|0907000221|26 Dien Bien Phu, Da Nang|Type2
+KH222|Business|Tiem banh Thanh Truc|0907000222|29 Dien Bien Phu, Da Nang|Type2
+KH223|Business|Quan com Thanh Binh|0907000223|32 Dien Bien Phu, Da Nang|Type2
+KH224|Business|Quan mi Dai Phat|0907000224|35 Dien Bien Phu, Da Nang|Type2
+KH225|Business|Tiem ca phe Bao An|0907000225|38 Dien Bien Phu, Da Nang|Type2
+KH226|Business|Cua hang nong san Hong Phuc|0907000226|41 Dien Bien Phu, Da Nang|Type2
+KH227|Business|Cua hang do go Thuan An|0907000227|44 Dien Bien Phu, Da Nang|Type2
+KH228|Business|Cua hang vai Hoa Moc|0907000228|47 Dien Bien Phu, Da Nang|Type2
+KH229|Business|Cua hang gia dung Thien An|0907000229|50 Dien Bien Phu, Da Nang|Type2
+KH230|Business|Quan bun Truc Lam|0907000230|53 Dien Bien Phu, Da Nang|Type2
+KH231|Business|Cua hang do dien Kim Ngan|0907000231|56 Dien Bien Phu, Da Nang|Type2
+KH232|Business|Tiem hoa Van Loc|0907000232|59 Dien Bien Phu, Da Nang|Type2
+KH233|Business|Cua hang thuc pham Ngoc Minh|0907000233|62 Dien Bien Phu, Da Nang|Type2
+KH234|Business|Cua hang giay An Phuc|0907000234|65 Dien Bien Phu, Da Nang|Type2
+KH235|Business|Tiem may An Khang|0907000235|68 Dien Bien Phu, Da Nang|Type2
+KH236|Business|Xuong in An Mien|0907000236|71 Dien Bien Phu, Da Nang|Type2
+KH237|Business|Xuong moc Song Han|0907000237|74 Dien Bien Phu, Da Nang|Type2
+KH238|Business|Xuong co khi Gia Han|0907000238|77 Dien Bien Phu, Da Nang|Type2
+KH239|Business|Cua hang gom Binh Minh|0907000239|80 Dien Bien Phu, Da Nang|Type2
+KH240|Business|Cua hang do the thao Minh Chau|0907000240|83 Dien Bien Phu, Da Nang|Type2
+KH241|Business|Cua hang do choi Minh Tam|0907000241|86 Dien Bien Phu, Da Nang|Type2
+KH242|Business|Quan an Thanh Truc|0907000242|89 Dien Bien Phu, Da Nang|Type2
+KH243|Business|Van phong tu van Song Han|0907000243|92 Dien Bien Phu, Da Nang|Type1
+KH244|Business|Van phong thiet ke Hong Phuc|0907000244|95 Dien Bien Phu, Da Nang|Type1
+KH245|Business|Trung tam ngoai ngu An Khang|0907000245|98 Dien Bien Phu, Da Nang|Type1
+KH246|Household|Ngo Minh Duc|0907000246|101 Dien Bien Phu, Da Nang|Area2
+KH247|Business|Tap hoa Minh Chau|0907000247|15 Ha Huy Tap, Da Nang|Type2
+KH248|Business|Sieu thi mini Minh Tam|0907000248|18 Ha Huy Tap, Da Nang|Type2
+KH249|Business|Cua hang trai cay Thanh Truc|0907000249|21 Ha Huy Tap, Da Nang|Type2
+KH250|Business|Nha sach Thanh Binh|0907000250|24 Ha Huy Tap, Da Nang|Type2
+KH251|Business|Cua hang rau sach Dai Phat|0907000251|27 Ha Huy Tap, Da Nang|Type2
+KH252|Business|Tiem banh Bao An|0907000252|30 Ha Huy Tap, Da Nang|Type2
+KH253|Business|Quan com Hong Phuc|0907000253|33 Ha Huy Tap, Da Nang|Type2
+KH254|Business|Quan mi Thuan An|0907000254|36 Ha Huy Tap, Da Nang|Type2
+KH255|Business|Tiem ca phe Hoa Moc|0907000255|39 Ha Huy Tap, Da Nang|Type2
+KH256|Business|Cua hang nong san Thien An|0907000256|42 Ha Huy Tap, Da Nang|Type2
+KH257|Business|Cua hang do go Truc Lam|0907000257|45 Ha Huy Tap, Da Nang|Type2
+KH258|Business|Cua hang vai Kim Ngan|0907000258|48 Ha Huy Tap, Da Nang|Type2
+KH259|Business|Cua hang gia dung Van Loc|0907000259|51 Ha Huy Tap, Da Nang|Type2
+KH260|Business|Quan bun Ngoc Minh|0907000260|54 Ha Huy Tap, Da Nang|Type2
+KH261|Business|Cua hang do dien An Phuc|0907000261|57 Ha Huy Tap, Da Nang|Type2
+KH262|Business|Tiem hoa An Khang|0907000262|60 Ha Huy Tap, Da Nang|Type2
+KH263|Business|Cua hang thuc pham An Mien|0907000263|63 Ha Huy Tap, Da Nang|Type2
+KH264|Business|Cua hang giay Song Han|0907000264|66 Ha Huy Tap, Da Nang|Type2
+KH265|Business|Tiem may Gia Han|0907000265|69 Ha Huy Tap, Da Nang|Type2
+KH266|Business|Xuong in Binh Minh|0907000266|72 Ha Huy Tap, Da Nang|Type2
+KH267|Business|Xuong moc Minh Chau|0907000267|75 Ha Huy Tap, Da Nang|Type2
+KH268|Business|Xuong co khi Minh Tam|0907000268|78 Ha Huy Tap, Da Nang|Type2
+KH269|Business|Cua hang gom Thanh Truc|0907000269|81 Ha Huy Tap, Da Nang|Type2
+KH270|Business|Cua hang do the thao Thanh Binh|0907000270|84 Ha Huy Tap, Da Nang|Type2
+KH271|Business|Cua hang do choi Dai Phat|0907000271|87 Ha Huy Tap, Da Nang|Type2
+KH272|Business|Quan an Bao An|0907000272|90 Ha Huy Tap, Da Nang|Type2
+KH273|Business|Van phong tu van Minh Chau|0907000273|93 Ha Huy Tap, Da Nang|Type1
+KH274|Business|Van phong thiet ke Thien An|0907000274|96 Ha Huy Tap, Da Nang|Type1
+KH275|Business|Trung tam ngoai ngu Gia Han|0907000275|99 Ha Huy Tap, Da Nang|Type1
+KH276|Household|Phan Thi Hong|0907000276|Kiet 102/6 Ha Huy Tap, Da Nang|Area1
+KH277|Business|Tap hoa Thanh Binh|0907000277|16 Ton Duc Thang, Da Nang|Type2
+KH278|Business|Sieu thi mini Dai Phat|0907000278|19 Ton Duc Thang, Da Nang|Type2
+KH279|Business|Cua hang trai cay Bao An|0907000279|22 Ton Duc Thang, Da Nang|Type2
+KH280|Business|Nha sach Hong Phuc|0907000280|25 Ton Duc Thang, Da Nang|Type2
+KH281|Business|Cua hang rau sach Thuan An|0907000281|28 Ton Duc Thang, Da Nang|Type2
+KH282|Business|Tiem banh Hoa Moc|0907000282|31 Ton Duc Thang, Da Nang|Type2
+KH283|Business|Quan com Thien An|0907000283|34 Ton Duc Thang, Da Nang|Type2
+KH284|Business|Quan mi Truc Lam|0907000284|37 Ton Duc Thang, Da Nang|Type2
+KH285|Business|Tiem ca phe Kim Ngan|0907000285|40 Ton Duc Thang, Da Nang|Type2
+KH286|Business|Cua hang nong san Van Loc|0907000286|43 Ton Duc Thang, Da Nang|Type2
+KH287|Business|Cua hang do go Ngoc Minh|0907000287|46 Ton Duc Thang, Da Nang|Type2
+KH288|Business|Cua hang vai An Phuc|0907000288|49 Ton Duc Thang, Da Nang|Type2
+KH289|Business|Cua hang gia dung An Khang|0907000289|52 Ton Duc Thang, Da Nang|Type2
+KH290|Business|Quan bun An Mien|0907000290|55 Ton Duc Thang, Da Nang|Type2
+KH291|Business|Cua hang do dien Song Han|0907000291|58 Ton Duc Thang, Da Nang|Type2
+KH292|Business|Tiem hoa Gia Han|0907000292|61 Ton Duc Thang, Da Nang|Type2
+KH293|Business|Cua hang thuc pham Binh Minh|0907000293|64 Ton Duc Thang, Da Nang|Type2
+KH294|Business|Cua hang giay Minh Chau|0907000294|67 Ton Duc Thang, Da Nang|Type2
+KH295|Business|Tiem may Minh Tam|0907000295|70 Ton Duc Thang, Da Nang|Type2
+KH296|Business|Xuong in Thanh Truc|0907000296|73 Ton Duc Thang, Da Nang|Type2
+KH297|Business|Xuong moc Thanh Binh|0907000297|76 Ton Duc Thang, Da Nang|Type2
+KH298|Business|Xuong co khi Dai Phat|0907000298|79 Ton Duc Thang, Da Nang|Type2
+KH299|Business|Cua hang gom Bao An|0907000299|82 Ton Duc Thang, Da Nang|Type2
+KH300|Business|Cua hang do the thao Hong Phuc|0907000300|85 Ton Duc Thang, Da Nang|Type2
+KH301|Business|Cua hang do choi Thuan An|0907000301|88 Ton Duc Thang, Da Nang|Type2
+KH302|Business|Quan an Hoa Moc|0907000302|91 Ton Duc Thang, Da Nang|Type2
+KH303|Business|Van phong tu van Thanh Binh|0907000303|94 Ton Duc Thang, Da Nang|Type1
+KH304|Business|Van phong thiet ke Van Loc|0907000304|97 Ton Duc Thang, Da Nang|Type1
+KH305|Business|Trung tam ngoai ngu Minh Tam|0907000305|100 Ton Duc Thang, Da Nang|Type1
+KH306|Household|Dang Quoc Viet|0907000306|103 Ton Duc Thang, Da Nang|Area2
+KH307|Business|Tap hoa Hong Phuc|0907000307|12 Nguyen Luong Bang, Da Nang|Type2
+KH308|Business|Sieu thi mini Thuan An|0907000308|15 Nguyen Luong Bang, Da Nang|Type2
+KH309|Business|Cua hang trai cay Hoa Moc|0907000309|18 Nguyen Luong Bang, Da Nang|Type2
+KH310|Business|Nha sach Thien An|0907000310|21 Nguyen Luong Bang, Da Nang|Type2
+KH311|Business|Cua hang rau sach Truc Lam|0907000311|24 Nguyen Luong Bang, Da Nang|Type2
+KH312|Business|Tiem banh Kim Ngan|0907000312|27 Nguyen Luong Bang, Da Nang|Type2
+KH313|Business|Quan com Van Loc|0907000313|30 Nguyen Luong Bang, Da Nang|Type2
+KH314|Business|Quan mi Ngoc Minh|0907000314|33 Nguyen Luong Bang, Da Nang|Type2
+KH315|Business|Tiem ca phe An Phuc|0907000315|36 Nguyen Luong Bang, Da Nang|Type2
+KH316|Business|Cua hang nong san An Khang|0907000316|39 Nguyen Luong Bang, Da Nang|Type2
+KH317|Business|Cua hang do go An Mien|0907000317|42 Nguyen Luong Bang, Da Nang|Type2
+KH318|Business|Cua hang vai Song Han|0907000318|45 Nguyen Luong Bang, Da Nang|Type2
+KH319|Business|Cua hang gia dung Gia Han|0907000319|48 Nguyen Luong Bang, Da Nang|Type2
+KH320|Business|Quan bun Binh Minh|0907000320|51 Nguyen Luong Bang, Da Nang|Type2
+KH321|Business|Cua hang do dien Minh Chau|0907000321|54 Nguyen Luong Bang, Da Nang|Type2
+KH322|Business|Tiem hoa Minh Tam|0907000322|57 Nguyen Luong Bang, Da Nang|Type2
+KH323|Business|Cua hang thuc pham Thanh Truc|0907000323|60 Nguyen Luong Bang, Da Nang|Type2
+KH324|Business|Cua hang giay Thanh Binh|0907000324|63 Nguyen Luong Bang, Da Nang|Type2
+KH325|Business|Tiem may Dai Phat|0907000325|66 Nguyen Luong Bang, Da Nang|Type2
+KH326|Business|Xuong in Bao An|0907000326|69 Nguyen Luong Bang, Da Nang|Type2
+KH327|Business|Xuong moc Hong Phuc|0907000327|72 Nguyen Luong Bang, Da Nang|Type2
+KH328|Business|Xuong co khi Thuan An|0907000328|75 Nguyen Luong Bang, Da Nang|Type2
+KH329|Business|Cua hang gom Hoa Moc|0907000329|78 Nguyen Luong Bang, Da Nang|Type2
+KH330|Business|Cua hang do the thao Thien An|0907000330|81 Nguyen Luong Bang, Da Nang|Type2
+KH331|Business|Cua hang do choi Truc Lam|0907000331|84 Nguyen Luong Bang, Da Nang|Type2
+KH332|Business|Quan an Kim Ngan|0907000332|87 Nguyen Luong Bang, Da Nang|Type2
+KH333|Business|Van phong tu van Hong Phuc|0907000333|90 Nguyen Luong Bang, Da Nang|Type1
+KH334|Business|Van phong thiet ke An Khang|0907000334|93 Nguyen Luong Bang, Da Nang|Type1
+KH335|Business|Trung tam ngoai ngu Dai Phat|0907000335|96 Nguyen Luong Bang, Da Nang|Type1
+KH336|Business|Trung tam tin hoc Ngoc Minh|0907000336|99 Nguyen Luong Bang, Da Nang|Type1
+KH337|Household|Bui Ngoc Anh|0907000337|Kiet 102/6 Nguyen Luong Bang, Da Nang|Area1
+KH338|Business|Tap hoa Thien An|0907000338|13 Lac Long Quan, Da Nang|Type2
+KH339|Business|Sieu thi mini Truc Lam|0907000339|16 Lac Long Quan, Da Nang|Type2
+KH340|Business|Cua hang trai cay Kim Ngan|0907000340|19 Lac Long Quan, Da Nang|Type2
+KH341|Business|Nha sach Van Loc|0907000341|22 Lac Long Quan, Da Nang|Type2
+KH342|Business|Cua hang rau sach Ngoc Minh|0907000342|25 Lac Long Quan, Da Nang|Type2
+KH343|Business|Tiem banh An Phuc|0907000343|28 Lac Long Quan, Da Nang|Type2
+KH344|Business|Quan com An Khang|0907000344|31 Lac Long Quan, Da Nang|Type2
+KH345|Business|Quan mi An Mien|0907000345|34 Lac Long Quan, Da Nang|Type2
+KH346|Business|Tiem ca phe Song Han|0907000346|37 Lac Long Quan, Da Nang|Type2
+KH347|Business|Cua hang nong san Gia Han|0907000347|40 Lac Long Quan, Da Nang|Type2
+KH348|Business|Cua hang do go Binh Minh|0907000348|43 Lac Long Quan, Da Nang|Type2
+KH349|Business|Cua hang vai Minh Chau|0907000349|46 Lac Long Quan, Da Nang|Type2
+KH350|Business|Cua hang gia dung Minh Tam|0907000350|49 Lac Long Quan, Da Nang|Type2
+KH351|Business|Quan bun Thanh Truc|0907000351|52 Lac Long Quan, Da Nang|Type2
+KH352|Business|Cua hang do dien Thanh Binh|0907000352|55 Lac Long Quan, Da Nang|Type2
+KH353|Business|Tiem hoa Dai Phat|0907000353|58 Lac Long Quan, Da Nang|Type2
+KH354|Business|Cua hang thuc pham Bao An|0907000354|61 Lac Long Quan, Da Nang|Type2
+KH355|Business|Cua hang giay Hong Phuc|0907000355|64 Lac Long Quan, Da Nang|Type2
+KH356|Business|Tiem may Thuan An|0907000356|67 Lac Long Quan, Da Nang|Type2
+KH357|Business|Xuong in Hoa Moc|0907000357|70 Lac Long Quan, Da Nang|Type2
+KH358|Business|Xuong moc Thien An|0907000358|73 Lac Long Quan, Da Nang|Type2
+KH359|Business|Xuong co khi Truc Lam|0907000359|76 Lac Long Quan, Da Nang|Type2
+KH360|Business|Cua hang gom Kim Ngan|0907000360|79 Lac Long Quan, Da Nang|Type2
+KH361|Business|Cua hang do the thao Van Loc|0907000361|82 Lac Long Quan, Da Nang|Type2
+KH362|Business|Cua hang do choi Ngoc Minh|0907000362|85 Lac Long Quan, Da Nang|Type2
+KH363|Business|Quan an An Phuc|0907000363|88 Lac Long Quan, Da Nang|Type2
+KH364|Business|Van phong tu van Thien An|0907000364|91 Lac Long Quan, Da Nang|Type1
+KH365|Business|Van phong thiet ke Gia Han|0907000365|94 Lac Long Quan, Da Nang|Type1
+KH366|Business|Trung tam ngoai ngu Thuan An|0907000366|97 Lac Long Quan, Da Nang|Type1
+KH367|Household|Truong Van Phat|0907000367|100 Lac Long Quan, Da Nang|Area2
+KH368|Business|Tap hoa Van Loc|0907000368|14 Ngo Quyen, Da Nang|Type2
+KH369|Business|Sieu thi mini Ngoc Minh|0907000369|17 Ngo Quyen, Da Nang|Type2
+KH370|Business|Cua hang trai cay An Phuc|0907000370|20 Ngo Quyen, Da Nang|Type2
+KH371|Business|Nha sach An Khang|0907000371|23 Ngo Quyen, Da Nang|Type2
+KH372|Business|Cua hang rau sach An Mien|0907000372|26 Ngo Quyen, Da Nang|Type2
+KH373|Business|Tiem banh Song Han|0907000373|29 Ngo Quyen, Da Nang|Type2
+KH374|Business|Quan com Gia Han|0907000374|32 Ngo Quyen, Da Nang|Type2
+KH375|Business|Quan mi Binh Minh|0907000375|35 Ngo Quyen, Da Nang|Type2
+KH376|Business|Tiem ca phe Minh Chau|0907000376|38 Ngo Quyen, Da Nang|Type2
+KH377|Business|Cua hang nong san Minh Tam|0907000377|41 Ngo Quyen, Da Nang|Type2
+KH378|Business|Cua hang do go Thanh Truc|0907000378|44 Ngo Quyen, Da Nang|Type2
+KH379|Business|Cua hang vai Thanh Binh|0907000379|47 Ngo Quyen, Da Nang|Type2
+KH380|Business|Cua hang gia dung Dai Phat|0907000380|50 Ngo Quyen, Da Nang|Type2
+KH381|Business|Quan bun Bao An|0907000381|53 Ngo Quyen, Da Nang|Type2
+KH382|Business|Cua hang do dien Hong Phuc|0907000382|56 Ngo Quyen, Da Nang|Type2
+KH383|Business|Tiem hoa Thuan An|0907000383|59 Ngo Quyen, Da Nang|Type2
+KH384|Business|Cua hang thuc pham Hoa Moc|0907000384|62 Ngo Quyen, Da Nang|Type2
+KH385|Business|Cua hang giay Thien An|0907000385|65 Ngo Quyen, Da Nang|Type2
+KH386|Business|Tiem may Truc Lam|0907000386|68 Ngo Quyen, Da Nang|Type2
+KH387|Business|Xuong in Kim Ngan|0907000387|71 Ngo Quyen, Da Nang|Type2
+KH388|Business|Xuong moc Van Loc|0907000388|74 Ngo Quyen, Da Nang|Type2
+KH389|Business|Xuong co khi Ngoc Minh|0907000389|77 Ngo Quyen, Da Nang|Type2
+KH390|Business|Cua hang gom An Phuc|0907000390|80 Ngo Quyen, Da Nang|Type2
+KH391|Business|Cua hang do the thao An Khang|0907000391|83 Ngo Quyen, Da Nang|Type2
+KH392|Business|Cua hang do choi An Mien|0907000392|86 Ngo Quyen, Da Nang|Type2
+KH393|Business|Quan an Song Han|0907000393|89 Ngo Quyen, Da Nang|Type2
+KH394|Business|Van phong tu van Van Loc|0907000394|92 Ngo Quyen, Da Nang|Type1
+KH395|Business|Van phong thiet ke Minh Tam|0907000395|95 Ngo Quyen, Da Nang|Type1
+KH396|Business|Trung tam ngoai ngu Truc Lam|0907000396|98 Ngo Quyen, Da Nang|Type1
+KH397|Household|Trinh Thu Giang|0907000397|Kiet 101/6 Ngo Quyen, Da Nang|Area1
+KH398|Business|Tap hoa An Khang|0907000398|15 Nguyen Cong Tru, Da Nang|Type2
+KH399|Business|Sieu thi mini An Mien|0907000399|18 Nguyen Cong Tru, Da Nang|Type2
+KH400|Business|Cua hang trai cay Song Han|0907000400|21 Nguyen Cong Tru, Da Nang|Type2
+KH401|Business|Nha sach Gia Han|0907000401|24 Nguyen Cong Tru, Da Nang|Type2
+KH402|Business|Cua hang rau sach Binh Minh|0907000402|27 Nguyen Cong Tru, Da Nang|Type2
+KH403|Business|Tiem banh Minh Chau|0907000403|30 Nguyen Cong Tru, Da Nang|Type2
+KH404|Business|Quan com Minh Tam|0907000404|33 Nguyen Cong Tru, Da Nang|Type2
+KH405|Business|Quan mi Thanh Truc|0907000405|36 Nguyen Cong Tru, Da Nang|Type2
+KH406|Business|Tiem ca phe Thanh Binh|0907000406|39 Nguyen Cong Tru, Da Nang|Type2
+KH407|Business|Cua hang nong san Dai Phat|0907000407|42 Nguyen Cong Tru, Da Nang|Type2
+KH408|Business|Cua hang do go Bao An|0907000408|45 Nguyen Cong Tru, Da Nang|Type2
+KH409|Business|Cua hang vai Hong Phuc|0907000409|48 Nguyen Cong Tru, Da Nang|Type2
+KH410|Business|Cua hang gia dung Thuan An|0907000410|51 Nguyen Cong Tru, Da Nang|Type2
+KH411|Business|Quan bun Hoa Moc|0907000411|54 Nguyen Cong Tru, Da Nang|Type2
+KH412|Business|Cua hang do dien Thien An|0907000412|57 Nguyen Cong Tru, Da Nang|Type2
+KH413|Business|Tiem hoa Truc Lam|0907000413|60 Nguyen Cong Tru, Da Nang|Type2
+KH414|Business|Cua hang thuc pham Kim Ngan|0907000414|63 Nguyen Cong Tru, Da Nang|Type2
+KH415|Business|Cua hang giay Van Loc|0907000415|66 Nguyen Cong Tru, Da Nang|Type2
+KH416|Business|Tiem may Ngoc Minh|0907000416|69 Nguyen Cong Tru, Da Nang|Type2
+KH417|Business|Xuong in An Phuc|0907000417|72 Nguyen Cong Tru, Da Nang|Type2
+KH418|Business|Xuong moc An Khang|0907000418|75 Nguyen Cong Tru, Da Nang|Type2
+KH419|Business|Xuong co khi An Mien|0907000419|78 Nguyen Cong Tru, Da Nang|Type2
+KH420|Business|Cua hang gom Song Han|0907000420|81 Nguyen Cong Tru, Da Nang|Type2
+KH421|Business|Cua hang do the thao Gia Han|0907000421|84 Nguyen Cong Tru, Da Nang|Type2
+KH422|Business|Cua hang do choi Binh Minh|0907000422|87 Nguyen Cong Tru, Da Nang|Type2
+KH423|Business|Quan an Minh Chau|0907000423|90 Nguyen Cong Tru, Da Nang|Type2
+KH424|Business|Van phong tu van An Khang|0907000424|93 Nguyen Cong Tru, Da Nang|Type1
+KH425|Business|Van phong thiet ke Dai Phat|0907000425|96 Nguyen Cong Tru, Da Nang|Type1
+KH426|Business|Trung tam ngoai ngu Ngoc Minh|0907000426|99 Nguyen Cong Tru, Da Nang|Type1
+KH427|Household|Vu Gia Bao|0907000427|102 Nguyen Cong Tru, Da Nang|Area2
+KH428|Business|Tap hoa Gia Han|0907000428|16 Le Huu Trac, Da Nang|Type2
+KH429|Business|Sieu thi mini Binh Minh|0907000429|19 Le Huu Trac, Da Nang|Type2
+KH430|Business|Cua hang trai cay Minh Chau|0907000430|22 Le Huu Trac, Da Nang|Type2
+KH431|Business|Nha sach Minh Tam|0907000431|25 Le Huu Trac, Da Nang|Type2
+KH432|Business|Cua hang rau sach Thanh Truc|0907000432|28 Le Huu Trac, Da Nang|Type2
+KH433|Business|Tiem banh Thanh Binh|0907000433|31 Le Huu Trac, Da Nang|Type2
+KH434|Business|Quan com Dai Phat|0907000434|34 Le Huu Trac, Da Nang|Type2
+KH435|Business|Quan mi Bao An|0907000435|37 Le Huu Trac, Da Nang|Type2
+KH436|Business|Tiem ca phe Hong Phuc|0907000436|40 Le Huu Trac, Da Nang|Type2
+KH437|Business|Cua hang nong san Thuan An|0907000437|43 Le Huu Trac, Da Nang|Type2
+KH438|Business|Cua hang do go Hoa Moc|0907000438|46 Le Huu Trac, Da Nang|Type2
+KH439|Business|Cua hang vai Thien An|0907000439|49 Le Huu Trac, Da Nang|Type2
+KH440|Business|Cua hang gia dung Truc Lam|0907000440|52 Le Huu Trac, Da Nang|Type2
+KH441|Business|Quan bun Kim Ngan|0907000441|55 Le Huu Trac, Da Nang|Type2
+KH442|Business|Cua hang do dien Van Loc|0907000442|58 Le Huu Trac, Da Nang|Type2
+KH443|Business|Tiem hoa Ngoc Minh|0907000443|61 Le Huu Trac, Da Nang|Type2
+KH444|Business|Cua hang thuc pham An Phuc|0907000444|64 Le Huu Trac, Da Nang|Type2
+KH445|Business|Cua hang giay An Khang|0907000445|67 Le Huu Trac, Da Nang|Type2
+KH446|Business|Tiem may An Mien|0907000446|70 Le Huu Trac, Da Nang|Type2
+KH447|Business|Xuong in Song Han|0907000447|73 Le Huu Trac, Da Nang|Type2
+KH448|Business|Xuong moc Gia Han|0907000448|76 Le Huu Trac, Da Nang|Type2
+KH449|Business|Xuong co khi Binh Minh|0907000449|79 Le Huu Trac, Da Nang|Type2
+KH450|Business|Cua hang gom Minh Chau|0907000450|82 Le Huu Trac, Da Nang|Type2
+KH451|Business|Cua hang do the thao Minh Tam|0907000451|85 Le Huu Trac, Da Nang|Type2
+KH452|Business|Cua hang do choi Thanh Truc|0907000452|88 Le Huu Trac, Da Nang|Type2
+KH453|Business|Quan an Thanh Binh|0907000453|91 Le Huu Trac, Da Nang|Type2
+KH454|Business|Van phong tu van Gia Han|0907000454|94 Le Huu Trac, Da Nang|Type1
+KH455|Business|Van phong thiet ke Thuan An|0907000455|97 Le Huu Trac, Da Nang|Type1
+KH456|Business|Trung tam ngoai ngu An Mien|0907000456|100 Le Huu Trac, Da Nang|Type1
+KH457|Household|Huynh Thi Hanh|0907000457|Kiet 103/6 Le Huu Trac, Da Nang|Area1
+KH458|Business|Tap hoa Minh Tam|0907000458|12 Chau Thi Vinh Te, Da Nang|Type2
+KH459|Business|Sieu thi mini Thanh Truc|0907000459|15 Chau Thi Vinh Te, Da Nang|Type2
+KH460|Business|Cua hang trai cay Thanh Binh|0907000460|18 Chau Thi Vinh Te, Da Nang|Type2
+KH461|Business|Nha sach Dai Phat|0907000461|21 Chau Thi Vinh Te, Da Nang|Type2
+KH462|Business|Cua hang rau sach Bao An|0907000462|24 Chau Thi Vinh Te, Da Nang|Type2
+KH463|Business|Tiem banh Hong Phuc|0907000463|27 Chau Thi Vinh Te, Da Nang|Type2
+KH464|Business|Quan com Thuan An|0907000464|30 Chau Thi Vinh Te, Da Nang|Type2
+KH465|Business|Quan mi Hoa Moc|0907000465|33 Chau Thi Vinh Te, Da Nang|Type2
+KH466|Business|Tiem ca phe Thien An|0907000466|36 Chau Thi Vinh Te, Da Nang|Type2
+KH467|Business|Cua hang nong san Truc Lam|0907000467|39 Chau Thi Vinh Te, Da Nang|Type2
+KH468|Business|Cua hang do go Kim Ngan|0907000468|42 Chau Thi Vinh Te, Da Nang|Type2
+KH469|Business|Cua hang vai Van Loc|0907000469|45 Chau Thi Vinh Te, Da Nang|Type2
+KH470|Business|Cua hang gia dung Ngoc Minh|0907000470|48 Chau Thi Vinh Te, Da Nang|Type2
+KH471|Business|Quan bun An Phuc|0907000471|51 Chau Thi Vinh Te, Da Nang|Type2
+KH472|Business|Cua hang do dien An Khang|0907000472|54 Chau Thi Vinh Te, Da Nang|Type2
+KH473|Business|Tiem hoa An Mien|0907000473|57 Chau Thi Vinh Te, Da Nang|Type2
+KH474|Business|Cua hang thuc pham Song Han|0907000474|60 Chau Thi Vinh Te, Da Nang|Type2
+KH475|Business|Cua hang giay Gia Han|0907000475|63 Chau Thi Vinh Te, Da Nang|Type2
+KH476|Business|Tiem may Binh Minh|0907000476|66 Chau Thi Vinh Te, Da Nang|Type2
+KH477|Business|Xuong in Minh Chau|0907000477|69 Chau Thi Vinh Te, Da Nang|Type2
+KH478|Business|Xuong moc Minh Tam|0907000478|72 Chau Thi Vinh Te, Da Nang|Type2
+KH479|Business|Xuong co khi Thanh Truc|0907000479|75 Chau Thi Vinh Te, Da Nang|Type2
+KH480|Business|Cua hang gom Thanh Binh|0907000480|78 Chau Thi Vinh Te, Da Nang|Type2
+KH481|Business|Cua hang do the thao Dai Phat|0907000481|81 Chau Thi Vinh Te, Da Nang|Type2
+KH482|Business|Cua hang do choi Bao An|0907000482|84 Chau Thi Vinh Te, Da Nang|Type2
+KH483|Business|Quan an Hong Phuc|0907000483|87 Chau Thi Vinh Te, Da Nang|Type2
+KH484|Business|Van phong tu van Minh Tam|0907000484|90 Chau Thi Vinh Te, Da Nang|Type1
+KH485|Business|Van phong thiet ke Truc Lam|0907000485|93 Chau Thi Vinh Te, Da Nang|Type1
+KH486|Business|Trung tam ngoai ngu Binh Minh|0907000486|96 Chau Thi Vinh Te, Da Nang|Type1
+KH487|Business|Trung tam tin hoc Hoa Moc|0907000487|99 Chau Thi Vinh Te, Da Nang|Type1
+KH488|Household|Duong Minh Khoa|0907000488|102 Chau Thi Vinh Te, Da Nang|Area2
+KH489|Business|Tap hoa Dai Phat|0907000489|13 Ngu Hanh Son, Da Nang|Type2
+KH490|Business|Sieu thi mini Bao An|0907000490|16 Ngu Hanh Son, Da Nang|Type2
+KH491|Business|Cua hang trai cay Hong Phuc|0907000491|19 Ngu Hanh Son, Da Nang|Type2
+KH492|Business|Nha sach Thuan An|0907000492|22 Ngu Hanh Son, Da Nang|Type2
+KH493|Business|Cua hang rau sach Hoa Moc|0907000493|25 Ngu Hanh Son, Da Nang|Type2
+KH494|Business|Tiem banh Thien An|0907000494|28 Ngu Hanh Son, Da Nang|Type2
+KH495|Business|Quan com Truc Lam|0907000495|31 Ngu Hanh Son, Da Nang|Type2
+KH496|Business|Quan mi Kim Ngan|0907000496|34 Ngu Hanh Son, Da Nang|Type2
+KH497|Business|Tiem ca phe Van Loc|0907000497|37 Ngu Hanh Son, Da Nang|Type2
+KH498|Business|Cua hang nong san Ngoc Minh|0907000498|40 Ngu Hanh Son, Da Nang|Type2
+KH499|Business|Cua hang do go An Phuc|0907000499|43 Ngu Hanh Son, Da Nang|Type2
+KH500|Business|Cua hang vai An Khang|0907000500|46 Ngu Hanh Son, Da Nang|Type2
+KH501|Business|Cua hang gia dung An Mien|0907000501|49 Ngu Hanh Son, Da Nang|Type2
+KH502|Business|Quan bun Song Han|0907000502|52 Ngu Hanh Son, Da Nang|Type2
+KH503|Business|Cua hang do dien Gia Han|0907000503|55 Ngu Hanh Son, Da Nang|Type2
+KH504|Business|Tiem hoa Binh Minh|0907000504|58 Ngu Hanh Son, Da Nang|Type2
+KH505|Business|Cua hang thuc pham Minh Chau|0907000505|61 Ngu Hanh Son, Da Nang|Type2
+KH506|Business|Cua hang giay Minh Tam|0907000506|64 Ngu Hanh Son, Da Nang|Type2
+KH507|Business|Tiem may Thanh Truc|0907000507|67 Ngu Hanh Son, Da Nang|Type2
+KH508|Business|Xuong in Thanh Binh|0907000508|70 Ngu Hanh Son, Da Nang|Type2
+KH509|Business|Xuong moc Dai Phat|0907000509|73 Ngu Hanh Son, Da Nang|Type2
+KH510|Business|Xuong co khi Bao An|0907000510|76 Ngu Hanh Son, Da Nang|Type2
+KH511|Business|Cua hang gom Hong Phuc|0907000511|79 Ngu Hanh Son, Da Nang|Type2
+KH512|Business|Cua hang do the thao Thuan An|0907000512|82 Ngu Hanh Son, Da Nang|Type2
+KH513|Business|Cua hang do choi Hoa Moc|0907000513|85 Ngu Hanh Son, Da Nang|Type2
+KH514|Business|Quan an Thien An|0907000514|88 Ngu Hanh Son, Da Nang|Type2
+KH515|Business|Van phong tu van Dai Phat|0907000515|91 Ngu Hanh Son, Da Nang|Type1
+KH516|Business|Van phong thiet ke Ngoc Minh|0907000516|94 Ngu Hanh Son, Da Nang|Type1
+KH517|Business|Trung tam ngoai ngu Thanh Truc|0907000517|97 Ngu Hanh Son, Da Nang|Type1
+KH518|Business|Tap hoa Thuan An|0907000518|14 Le Van Hien, Da Nang|Type2
+KH519|Business|Sieu thi mini Hoa Moc|0907000519|17 Le Van Hien, Da Nang|Type2
+KH520|Business|Cua hang trai cay Thien An|0907000520|20 Le Van Hien, Da Nang|Type2
+KH521|Business|Nha sach Truc Lam|0907000521|23 Le Van Hien, Da Nang|Type2
+KH522|Business|Cua hang rau sach Kim Ngan|0907000522|26 Le Van Hien, Da Nang|Type2
+KH523|Business|Tiem banh Van Loc|0907000523|29 Le Van Hien, Da Nang|Type2
+KH524|Business|Quan com Ngoc Minh|0907000524|32 Le Van Hien, Da Nang|Type2
+KH525|Business|Quan mi An Phuc|0907000525|35 Le Van Hien, Da Nang|Type2
+KH526|Business|Tiem ca phe An Khang|0907000526|38 Le Van Hien, Da Nang|Type2
+KH527|Business|Cua hang nong san An Mien|0907000527|41 Le Van Hien, Da Nang|Type2
+KH528|Business|Cua hang do go Song Han|0907000528|44 Le Van Hien, Da Nang|Type2
+KH529|Business|Cua hang vai Gia Han|0907000529|47 Le Van Hien, Da Nang|Type2
+KH530|Business|Cua hang gia dung Binh Minh|0907000530|50 Le Van Hien, Da Nang|Type2
+KH531|Business|Quan bun Minh Chau|0907000531|53 Le Van Hien, Da Nang|Type2
+KH532|Business|Cua hang do dien Minh Tam|0907000532|56 Le Van Hien, Da Nang|Type2
+KH533|Business|Tiem hoa Thanh Truc|0907000533|59 Le Van Hien, Da Nang|Type2
+KH534|Business|Cua hang thuc pham Thanh Binh|0907000534|62 Le Van Hien, Da Nang|Type2
+KH535|Business|Cua hang giay Dai Phat|0907000535|65 Le Van Hien, Da Nang|Type2
+KH536|Business|Tiem may Bao An|0907000536|68 Le Van Hien, Da Nang|Type2
+KH537|Business|Xuong in Hong Phuc|0907000537|71 Le Van Hien, Da Nang|Type2
+KH538|Business|Xuong moc Thuan An|0907000538|74 Le Van Hien, Da Nang|Type2
+KH539|Business|Xuong co khi Hoa Moc|0907000539|77 Le Van Hien, Da Nang|Type2
+KH540|Business|Cua hang gom Thien An|0907000540|80 Le Van Hien, Da Nang|Type2
+KH541|Business|Cua hang do the thao Truc Lam|0907000541|83 Le Van Hien, Da Nang|Type2
+KH542|Business|Cua hang do choi Kim Ngan|0907000542|86 Le Van Hien, Da Nang|Type2
+KH543|Business|Quan an Van Loc|0907000543|89 Le Van Hien, Da Nang|Type2
+KH544|Business|Van phong tu van Thuan An|0907000544|92 Le Van Hien, Da Nang|Type1
+KH545|Business|Van phong thiet ke An Mien|0907000545|95 Le Van Hien, Da Nang|Type1
+KH546|Business|Trung tam ngoai ngu Bao An|0907000546|98 Le Van Hien, Da Nang|Type1
+KH547|Business|Tap hoa Truc Lam|0907000547|15 Ong Ich Duong, Da Nang|Type2
+KH548|Business|Sieu thi mini Kim Ngan|0907000548|18 Ong Ich Duong, Da Nang|Type2
+KH549|Business|Cua hang trai cay Van Loc|0907000549|21 Ong Ich Duong, Da Nang|Type2
+KH550|Business|Nha sach Ngoc Minh|0907000550|24 Ong Ich Duong, Da Nang|Type2
+KH551|Business|Cua hang rau sach An Phuc|0907000551|27 Ong Ich Duong, Da Nang|Type2
+KH552|Business|Tiem banh An Khang|0907000552|30 Ong Ich Duong, Da Nang|Type2
+KH553|Business|Quan com An Mien|0907000553|33 Ong Ich Duong, Da Nang|Type2
+KH554|Business|Quan mi Song Han|0907000554|36 Ong Ich Duong, Da Nang|Type2
+KH555|Business|Tiem ca phe Gia Han|0907000555|39 Ong Ich Duong, Da Nang|Type2
+KH556|Business|Cua hang nong san Binh Minh|0907000556|42 Ong Ich Duong, Da Nang|Type2
+KH557|Business|Cua hang do go Minh Chau|0907000557|45 Ong Ich Duong, Da Nang|Type2
+KH558|Business|Cua hang vai Minh Tam|0907000558|48 Ong Ich Duong, Da Nang|Type2
+KH559|Business|Cua hang gia dung Thanh Truc|0907000559|51 Ong Ich Duong, Da Nang|Type2
+KH560|Business|Quan bun Thanh Binh|0907000560|54 Ong Ich Duong, Da Nang|Type2
+KH561|Business|Cua hang do dien Dai Phat|0907000561|57 Ong Ich Duong, Da Nang|Type2
+KH562|Business|Tiem hoa Bao An|0907000562|60 Ong Ich Duong, Da Nang|Type2
+KH563|Business|Cua hang thuc pham Hong Phuc|0907000563|63 Ong Ich Duong, Da Nang|Type2
+KH564|Business|Cua hang giay Thuan An|0907000564|66 Ong Ich Duong, Da Nang|Type2
+KH565|Business|Tiem may Hoa Moc|0907000565|69 Ong Ich Duong, Da Nang|Type2
+KH566|Business|Xuong in Thien An|0907000566|72 Ong Ich Duong, Da Nang|Type2
+KH567|Business|Xuong moc Truc Lam|0907000567|75 Ong Ich Duong, Da Nang|Type2
+KH568|Business|Xuong co khi Kim Ngan|0907000568|78 Ong Ich Duong, Da Nang|Type2
+KH569|Business|Cua hang gom Van Loc|0907000569|81 Ong Ich Duong, Da Nang|Type2
+KH570|Business|Cua hang do the thao Ngoc Minh|0907000570|84 Ong Ich Duong, Da Nang|Type2
+KH571|Business|Cua hang do choi An Phuc|0907000571|87 Ong Ich Duong, Da Nang|Type2
+KH572|Business|Quan an An Khang|0907000572|90 Ong Ich Duong, Da Nang|Type2
+KH573|Business|Van phong tu van Truc Lam|0907000573|93 Ong Ich Duong, Da Nang|Type1
+KH574|Business|Van phong thiet ke Binh Minh|0907000574|96 Ong Ich Duong, Da Nang|Type1
+KH575|Business|Trung tam ngoai ngu Hoa Moc|0907000575|99 Ong Ich Duong, Da Nang|Type1
+KH576|Business|Tap hoa Ngoc Minh|0907000576|16 Cach Mang Thang Tam, Da Nang|Type2
+KH577|Business|Sieu thi mini An Phuc|0907000577|19 Cach Mang Thang Tam, Da Nang|Type2
+KH578|Business|Cua hang trai cay An Khang|0907000578|22 Cach Mang Thang Tam, Da Nang|Type2
+KH579|Business|Nha sach An Mien|0907000579|25 Cach Mang Thang Tam, Da Nang|Type2
+KH580|Business|Cua hang rau sach Song Han|0907000580|28 Cach Mang Thang Tam, Da Nang|Type2
+KH581|Business|Tiem banh Gia Han|0907000581|31 Cach Mang Thang Tam, Da Nang|Type2
+KH582|Business|Quan com Binh Minh|0907000582|34 Cach Mang Thang Tam, Da Nang|Type2
+KH583|Business|Quan mi Minh Chau|0907000583|37 Cach Mang Thang Tam, Da Nang|Type2
+KH584|Business|Tiem ca phe Minh Tam|0907000584|40 Cach Mang Thang Tam, Da Nang|Type2
+KH585|Business|Cua hang nong san Thanh Truc|0907000585|43 Cach Mang Thang Tam, Da Nang|Type2
+KH586|Business|Cua hang do go Thanh Binh|0907000586|46 Cach Mang Thang Tam, Da Nang|Type2
+KH587|Business|Cua hang vai Dai Phat|0907000587|49 Cach Mang Thang Tam, Da Nang|Type2
+KH588|Business|Cua hang gia dung Bao An|0907000588|52 Cach Mang Thang Tam, Da Nang|Type2
+KH589|Business|Quan bun Hong Phuc|0907000589|55 Cach Mang Thang Tam, Da Nang|Type2
+KH590|Business|Cua hang do dien Thuan An|0907000590|58 Cach Mang Thang Tam, Da Nang|Type2
+KH591|Business|Tiem hoa Hoa Moc|0907000591|61 Cach Mang Thang Tam, Da Nang|Type2
+KH592|Business|Cua hang thuc pham Thien An|0907000592|64 Cach Mang Thang Tam, Da Nang|Type2
+KH593|Business|Cua hang giay Truc Lam|0907000593|67 Cach Mang Thang Tam, Da Nang|Type2
+KH594|Business|Tiem may Kim Ngan|0907000594|70 Cach Mang Thang Tam, Da Nang|Type2
+KH595|Business|Xuong in Van Loc|0907000595|73 Cach Mang Thang Tam, Da Nang|Type2
+KH596|Business|Xuong moc Ngoc Minh|0907000596|76 Cach Mang Thang Tam, Da Nang|Type2
+KH597|Business|Xuong co khi An Phuc|0907000597|79 Cach Mang Thang Tam, Da Nang|Type2
+KH598|Business|Cua hang gom An Khang|0907000598|82 Cach Mang Thang Tam, Da Nang|Type2
+KH599|Business|Cua hang do the thao An Mien|0907000599|85 Cach Mang Thang Tam, Da Nang|Type2
+KH600|Business|Cua hang do choi Song Han|0907000600|88 Cach Mang Thang Tam, Da Nang|Type2
+KH601|Business|Quan an Gia Han|0907000601|91 Cach Mang Thang Tam, Da Nang|Type2
+KH602|Business|Van phong tu van Ngoc Minh|0907000602|94 Cach Mang Thang Tam, Da Nang|Type1
+KH603|Business|Van phong thiet ke Thanh Truc|0907000603|97 Cach Mang Thang Tam, Da Nang|Type1
+KH604|Business|Trung tam ngoai ngu Kim Ngan|0907000604|100 Cach Mang Thang Tam, Da Nang|Type1

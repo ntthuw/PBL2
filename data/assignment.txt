@@ -1,4 +1,5 @@
 AssignmentID|Date|ShiftID|VehicleID|DriverID|Janitor1ID|Janitor2ID
+# Ca da het gio de thu Hoan tat ca: CV007 trong assignment_history.txt.
 # Cac lich duoi day la du lieu tuong lai de Demo hien tai co the nap va confirm.
 # TODAY+N duoc tinh tu ngay chay demo; dung token nay de du lieu khong bi cu theo thoi gian.
 # CV001-CV002: hai doi lam hai ca khac nhau trong cung ngay.

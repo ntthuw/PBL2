@@ -1,5 +1,6 @@
 #include "raylib.h"
 #include "EmployeeWorkSystem.h"
+#include "FileIO/AssignmentHistory.h"
 #include "Managers/AuthManager.h"
 #include "Managers/CustomerManager.h"
 #include "Managers/ExpenseManager.h"
@@ -9,6 +10,7 @@
 #include "Objects/Janitor.h"
 #include "Objects/Manager.h"
 #include <algorithm>
+#include <cerrno>
 #include <cctype>
 #include <ctime>
 #include <fstream>
@@ -229,6 +231,8 @@ struct AppData {
         loadEmployees("data/employee.txt");
         loadVehicles("data/vehicle.txt");
         loadAssignments("data/assignment.txt");
+        loadAssignmentHistory(work, readRows("data/assignment_history.txt", 7, true),
+                              readRows("data/attendance.txt", 4, true));
         loadCustomers("data/customer.txt");
         invoices.loadFromFile("data/invoice.txt");
         expenses.loadFromFile("data/expenses.txt");
@@ -236,9 +240,10 @@ struct AppData {
         checkInvoiceRelations();
     }
 
-    vector<vector<string> > readRows(const string& path, size_t columns)
+    vector<vector<string> > readRows(const string& path, size_t columns, bool optional = false)
     {
         ifstream file(path.c_str());
+        if (!file.is_open() && optional && errno == ENOENT) return {};
         if (!file.is_open()) throw runtime_error("Không mở được " + path);
         vector<vector<string> > rows;
         string line;

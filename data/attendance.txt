@@ -1,0 +1,6 @@
+AssignmentID|EmployeeID|CheckIn|CheckOut
+# Gio theo HH:MM. De trong neu nhan vien chua ghi gio vao/ra.
+# NV001 giu OnTime, NV002 thanh MissingCheckOut, NV003 (chua check-in) thanh Absent.
+CV007|NV001|05:30|12:00
+CV007|NV002|05:40|
+CV007|NV003||

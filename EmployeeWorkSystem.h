@@ -19,6 +19,8 @@ private:
     VehicleManager& vehicleManager;
 
     bool canModifyAssignment(const string& assignmentId) const;
+    void validateNewAssignmentSlot(const Assignment& assignment) const;
+    void insertAssignmentWithAttendance(const Assignment& assignment);
 
     void validateTeamComposition(
         const vector<string>& employeeIds
@@ -91,6 +93,8 @@ public:
 
     // Assignment
     void createAssignment(const Assignment& assignment);
+    // Nap lich da duoc xac nhan, ke ca khi ca da bat dau hoac ket thuc.
+    void restoreAssignedAssignment(const Assignment& assignment);
 
     bool editAssignment(
         const string& assignmentId,

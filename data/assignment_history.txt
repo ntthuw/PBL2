@@ -1,0 +1,4 @@
+AssignmentID|Date|ShiftID|VehicleID|DriverID|Janitor1ID|Janitor2ID
+# Ca da duoc xac nhan va da het gio, san sang de thu "Hoan tat ca".
+# CV007: Assigned -> Completed. Xem gio vao/ra trong attendance.txt.
+CV007|2025-11-26|CA01|XE001|NV001|NV002|NV003
