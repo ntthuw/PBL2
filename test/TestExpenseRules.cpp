@@ -36,6 +36,15 @@ int main() {
         ++checks;
     }
 
+    bool futureRejected = false;
+    try {
+        Expense tomorrow("CP02", "Fuel", 1000, "9999-12-31", "test");
+    } catch (const invalid_argument&) {
+        futureRejected = true;
+    }
+    assert(futureRejected);
+    ++checks;
+
     // 2. Khong cho sua loai Fuel thanh Salary.
     Expense valid(
         "CP01", "Fuel", 1000,

@@ -1,3 +1,4 @@
+#include <fstream>
 
 #include "InvoiceManager.h"
 #include "TemplateUtils.h"
@@ -274,7 +275,7 @@ bool InvoiceManager::deleteInvoice(
         }
     }
 
-    if (index == -1) {
+    if (index == -1 || arr[index].getInvoice_status() != "Unpaid") {
         return false;
     }
 
@@ -417,40 +418,24 @@ long long InvoiceManager::calculateCollectedRevenue() const {
 
 // ==================== DOC FILE ====================
 
-void InvoiceManager::loadFromFile(
-    const string& filePath)
+void InvoiceManager::loadFromFile(const string& filePath, const string& customerId)
 {
-    FileManager& fm = FileManager::getInstance();
-
-    if (!fm.fileExists(filePath)) {
-        InvoiceManager empty;
-        *this = empty;
-        return;
-    }
-
-    vector<string> lines = fm.readFile(filePath);
-
     InvoiceManager temp;
-
-    for (size_t i = 0; i < lines.size(); i++) {
-        try {
-            if (lines[i].empty()) {
-                throw invalid_argument(
-                    "Dong du lieu rong"
-                );
-            }
-
-            Invoice invoice = lineToInvoice(lines[i]);
-            temp.addInvoice(invoice);
+    ifstream input(filePath);
+    if (!input && FileManager::getInstance().fileExists(filePath)) throw runtime_error("Không mở được tệp hóa đơn");
+    string line;
+    int number = 0;
+    while (getline(input, line)) {
+        ++number;
+        if (!line.empty() && line.back() == '\r') line.pop_back();
+        if (!customerId.empty()) {
+            const size_t first = line.find('|');
+            if (first == string::npos || line.compare(first + 1, customerId.size() + 1, customerId + "|") != 0) continue;
         }
-        catch (const exception& e) {
-            throw runtime_error(
-                "Loi du lieu hoa don dong " +
-                to_string(i + 1) + ": " + e.what()
-            );
-        }
+        try { temp.addInvoice(lineToInvoice(line)); }
+        catch (const exception& e) { throw runtime_error("Lỗi hóa đơn dòng " + to_string(number) + ": " + e.what()); }
     }
-
+    if (input.bad()) throw runtime_error("Lỗi đọc tệp hóa đơn");
     *this = temp;
 }
 

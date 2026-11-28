@@ -58,6 +58,6 @@ public:
     long long calculateCollectedRevenue() const;
 
     // Doc ghi file
-    void loadFromFile(const string& filePath);
+    void loadFromFile(const string& filePath, const string& customerId = "");
     void saveToFile(const string& filePath) const;
 };

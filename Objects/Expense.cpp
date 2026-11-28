@@ -2,6 +2,7 @@
 #include "Expense.h"
 
 #include <cctype>
+#include <ctime>
 #include <iostream>
 #include <stdexcept>
 
@@ -118,6 +119,16 @@ bool isValidDate(const string& value) {
     return day >= 1 && day <= daysInMonth[month - 1];
 }
 
+void validateExpenseDate(const string& date) {
+    if (!isValidDate(date)) throw invalid_argument("Ngày chi phí không hợp lệ (YYYY-MM-DD)");
+    time_t now = time(nullptr);
+    const tm* local = localtime(&now);
+    char today[11] = {};
+    if (!local || !strftime(today, sizeof(today), "%Y-%m-%d", local))
+        throw runtime_error("Không đọc được ngày hiện tại");
+    if (date > today) throw invalid_argument("Ngày chi thực tế không thể ở tương lai");
+}
+
 } // namespace
 
 
@@ -184,11 +195,7 @@ string Expense::getDate() const {
 }
 
 void Expense::setDate(const string& value) {
-    if (!isValidDate(value)) {
-        throw invalid_argument(
-            "Ngay chi phi khong hop le (YYYY-MM-DD)"
-        );
-    }
+    validateExpenseDate(value);
 
     date = value;
 }
@@ -215,11 +222,7 @@ void Expense::validate() const {
         );
     }
 
-    if (!isValidDate(date)) {
-        throw invalid_argument(
-            "Ngay chi phi khong hop le (YYYY-MM-DD)"
-        );
-    }
+    validateExpenseDate(date);
 
     validateText(description, "Mo ta chi phi");
 }
